@@ -118,7 +118,7 @@ personal-finance-agent/
 |---|---|---|
 | 1 | Project structure, sample data, CSV loading | Roll No. 005 |
 | 2 | Categorization and income/expense calculations | Roll No. 021 |
-| 3 | Categorization and income/expense calculations | Roll No. 033 |
+| 3 | Join all parts and test | Roll No. 033 |
 | 4 | Menu and monthly report | Roll No. 053 |
 | 5 | README, final testing, and demo | Roll No. 106 |
 | 6 | Unusual spending detection | Roll No. 205 |
