@@ -4,12 +4,12 @@
 
 | Name | Roll Number | GitHub |
 |---|---|---|
-| Muhammad Ali | 005 | [GitHub Username] |
-| Ruhaab | 021 | [GitHub Username] |
-| Muhammad Assam | 033 | [assam-dev](https://github.com/assam-dev) |
-| Ifrah | 053 | [GitHub Username] |
-| Eman Shakeel | 106 | [GitHub Username] |
-| Izrar Shahzad | 205 | [GitHub Username] |
+| Muhammad Ali | 005 | [assam-dev](https://github.com/assam-dev/AI-F26-Project-005-033-053-021-106-205/) |
+| Ruhaab | 021 | [assam-dev](https://github.com/assam-dev/AI-F26-Project-005-033-053-021-106-205/) |
+| Muhammad Assam | 033 | [assam-dev](https://github.com/assam-dev/AI-F26-Project-005-033-053-021-106-205/) |
+| Ifrah | 053 | [assam-dev](https://github.com/assam-dev/AI-F26-Project-005-033-053-021-106-205/) |
+| Eman Shakeel | 106 | [assam-dev](https://github.com/assam-dev/AI-F26-Project-005-033-053-021-106-205/) |
+| Izrar Shahzad | 205 | [assam-dev](https://github.com/assam-dev/AI-F26-Project-005-033-053-021-106-205/) |
 
 
 ## Idea
