@@ -50,9 +50,6 @@ We will use fictional sample data only.
 ## Flowchart
 
 -- ctrl + shift + v to preview flowchart --
-
-![My Image](flowchart.png)
-
 ```mermaid
 flowchart TD
     A(["Start"]) --> B["Load CSV file"]
