@@ -4,12 +4,12 @@
 
 | Name | Roll Number | GitHub |
 |---|---|---|
-| [Full Name] | 005 | [GitHub Username] |
-| [Full Name] | 021 | [GitHub Username] |
-| [Your Full Name] | 033 | [assam-dev](https://github.com/assam-dev) |
-| [Full Name] | 053 | [GitHub Username] |
-| [Full Name] | 106 | [GitHub Username] |
-| [Full Name] | 205 | [GitHub Username] |
+| Muhammad Ali | 005 | [GitHub Username] |
+| Ruhaab | 021 | [GitHub Username] |
+| Muhammad Assam | 033 | [assam-dev](https://github.com/assam-dev) |
+| Ifrah | 053 | [GitHub Username] |
+| Eman Shakeel | 106 | [GitHub Username] |
+| Izrar Shahzad | 205 | [GitHub Username] |
 
 
 ## Idea
@@ -121,10 +121,10 @@ personal-finance-agent/
 |---|---|---|
 | 1 | Project structure, sample data, CSV loading | Roll No. 005 |
 | 2 | Categorization and income/expense calculations | Roll No. 021 |
-| 3 | Unusual spending detection | Roll No. 033 |
+| 3 | Categorization and income/expense calculations | Roll No. 033 |
 | 4 | Menu and monthly report | Roll No. 053 |
-| 5 | Join all parts and test | Roll No. 106 |
-| 6 | README, final testing, and demo | Roll No. 205 |
+| 5 | README, final testing, and demo | Roll No. 106 |
+| 6 | Unusual spending detection | Roll No. 205 |
 
 All members help with testing and final fixes.
 
